@@ -29,40 +29,37 @@ end-to-end AI systems that I validate with real users. I have led cross-function
 - [Accepted] IEEE ICLT 2026 - *Consumer Electronics Physiological Data as a Foundation for Physics-Informed Neural Networks* (2nd author)
 - Co-developed HCMUT's *Introduction to Computing* textbook (2026 edition)
 
+## Open-source
+
+Code, experiments and write-ups live at [github.com/minhquan-maker](https://github.com/minhquan-maker).
+
 ## Selected projects
 
-| Project | Description |
-| --- | --- |
-| [AquaGuard](https://aquaguard.vn) | Flood coordination platform. Led a team of 12+; validated with 500+ users; secured USD 4,000+ in grants. |
-| [EnableCode](https://enablecode.vercel.app) | Hands-free programming interface using facial gestures and visual programming. |
-| [Svaro](https://svaro.odylytics.com) | LLM-based assistant for customer queries on stock, orders and deliveries. |
-| [Includio](https://includio.odylytics.com) | AI-assisted interview preparation for neurodivergent users, including people with ADHD. |
-| [Movago](https://movago.odylytics.com) | Freight audit tool that reconciles each charge against its shipment before payment. |
+**[AquaGuard](https://aquaguard.vn)** · Flood coordination platform
+Connects residents and responders during floods. Led a team of 12+, validated with 500+ users and secured USD 4,000+ in grants.
+
+**[Includio](https://includio.odylytics.com)** · AI interview preparation for neurodivergent users
+Practice-and-feedback tool for job seekers, including people with ADHD.
+
+**[Movago](https://movago.odylytics.com)** · Freight audit
+Reconciles each freight charge against its shipment before payment.
+
+**[EnableCode](https://enablecode.vercel.app)** · Hands-free programming
+Facial-gesture input and visual programming for developers who cannot use a keyboard. More at [Odylytics](https://odylytics.com).
 
 ## Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=white)
+**ML & research** &nbsp; ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+
+**Backend & data** &nbsp; ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=white)
+
+**Frontend** &nbsp; ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
+
+**Tooling & deployment** &nbsp; ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ## Recognition
 
-| Result | Contest | Level | Year |
-| --- | --- | --- | --- |
-| Top 1 | EPICS 8th Contest, ASU & DOWVN | International | 2026 |
-| Top 1 | OISP Presentation Contest, HCMUT | Institutional | 2026 |
-| Top 1 | KTC Business Hackathon, K-College | National | 2026 |
-| Top 2 | Bach Khoa Innovation, HCMUT | International | 2026 |
-| Top 2 | HPCC Hackathon, HCMUT | Institutional | 2026 |
+**5× competition winner** in 2026: 3× Top 1 (EPICS 8th Contest by ASU & DOWVN, KTC Business Hackathon, OISP Presentation Contest) and 2× Top 2 (Bach Khoa Innovation, HPCC Hackathon).
 
 Certifications: Microsoft Azure AI Essentials, Deep Learning with Python (3 certificates),
 Microsoft Azure (2 certificates), Product Management (AHA!), SQL Intermediate (HackerRank).
