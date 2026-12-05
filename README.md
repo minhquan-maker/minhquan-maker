@@ -1,36 +1,43 @@
 # Minh Quan Nguyen
 
-AI undergraduate at UTS × HCMUT · Co-founder at Odylytics · Venture Analyst at Block71 Vietnam
+AI undergraduate at UTS × HCMUT · Research Assistant at URA Research Group · Co-founder at Odylytics
 
 [LinkedIn](https://www.linkedin.com/in/ngminhquan) · [Portfolio](https://minhquannguyen.vercel.app/) · [Email](mailto:minhquan.alex2512@gmail.com)
 
-## About me
+## About
 
-AI undergraduate and early-stage founder based in Ho Chi Minh City, Vietnam. My work spans machine
-learning research, venture scouting and market research across three markets (Vietnam, Singapore,
-Japan), and I have led cross-functional teams of up to 12 members. I am interested in applying AI
-and data to drive innovation and tackle climate disasters in Vietnam.
+AI undergraduate and research assistant in Ho Chi Minh City, Vietnam. I work on machine learning for
+video understanding and physiological signals, and build end-to-end AI systems that I validate with
+real users. I also work in venture scouting and market research across Vietnam, Singapore and Japan,
+and have led cross-functional teams of up to 12 members.
 
-- Bachelor of AI at UTS × HCMUT
-- Venture Analyst at [B71 Vietnam](https://block71.co/vietnam)
-- Co-founder at [Odylytics](https://odylytics.com)
-- Research Assistant at [URA Research Group](https://ura.hcmut.edu.vn), HCMUT, VN.
+- B.Sc. in Artificial Intelligence, UTS × HCMUT
+- Research Assistant, [URA Research Group](https://ura.hcmut.edu.vn), HCMUT
+- Co-founder, [Odylytics](https://odylytics.com)
+- Venture Analyst, [B71 Vietnam](https://block71.co/vietnam)
 
-## Projects
+## Research interests
+
+- **Video understanding:** early action anticipation, 3D skeleton motion, spatio-temporal causal modeling
+- **Physics-informed learning:** neural networks grounded in physiological and sensor data
+- **AI for climate resilience:** data-driven flood prediction and coordination in Vietnam
+- **Applied ML systems:** human-centred, accessible and reliable AI deployed with real users
+
+## Publications
+
+- [Accepted] IEEE KSE 2026 - *Leveraging 3D Skeleton Motion for Early Action Anticipation via Spatio-Temporal Causal Modeling* (2nd author)
+- [Accepted] IEEE ICLT 2026 - *Consumer Electronics Physiological Data as a Foundation for Physics-Informed Neural Networks* (2nd author)
+- Co-developed HCMUT's *Introduction to Computing* textbook (2026 edition)
+
+## Selected projects
 
 | Project | Description |
 | --- | --- |
-| [AquaGuard](https://aquaguard.vn) | Flood coordination platform. Led a team of 12+; validated with 500+ users and secured USD 4,000+ in grants. |
-| [EnableCode](https://enablecode.vercel.app) | Hands-free coding platform using facial gestures and visual programming. |
-| [Svaro](https://svaro.odylytics.com) | AI assistant that answers customer questions about stock, orders and deliveries in seconds. |
-| [Includio](https://includio.odylytics.com) | AI-assisted interview preparation platform for neurodivergent individuals, including people with ADHD. |
-| [Movago](https://movago.odylytics.com) | AI tool that audits every freight charge against its shipment before payment. |
-
-## Research
-
-- [Accepted] IEEE KSE 2026 - Leveraging 3D Skeleton Motion for Early Action Anticipation via Spatio-Temporal Causal Modeling (2nd author)
-- [Accepted] IEEE ICLT 2026 - Consumer Electronics Physiological Data as a Foundation for Physics-Informed Neural Networks (2nd author)
-- Co-developed HCMUT's *Introduction to Computing* textbook (2026 edition).
+| [AquaGuard](https://aquaguard.vn) | Flood coordination platform. Led a team of 12+; validated with 500+ users; secured USD 4,000+ in grants. |
+| [EnableCode](https://enablecode.vercel.app) | Hands-free programming interface using facial gestures and visual programming. |
+| [Svaro](https://svaro.odylytics.com) | LLM-based assistant for customer queries on stock, orders and deliveries. |
+| [Includio](https://includio.odylytics.com) | AI-assisted interview preparation for neurodivergent users, including people with ADHD. |
+| [Movago](https://movago.odylytics.com) | Freight audit tool that reconciles each charge against its shipment before payment. |
 
 ## Stack
 
