@@ -11,7 +11,7 @@ reliability of large language models and on machine learning for video understan
 end-to-end AI systems that I validate with real users. I have led cross-functional teams of up to
 12 members.
 
-- B.Sc. in Artificial Intelligence, UTS × HCMUT
+- Bachelor of AI, UTS × HCMUT
 - Research Assistant, [URA Research Group](https://ura.hcmut.edu.vn), HCMUT
 - Co-founder & AI Lead, [Odylytics](https://odylytics.com)
 
