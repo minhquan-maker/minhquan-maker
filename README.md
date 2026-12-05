@@ -1,36 +1,48 @@
 # Minh Quan Nguyen
 
-AI undergraduate at UTS × HCMUT · Co-founder at Odylytics · Venture Analyst at Block71 Vietnam
+Research & engineering assistant in machine learning · B.AI at UTS × HCMUT · Research Assistant at URA Research Group · Co-founder at Odylytics
 
 [LinkedIn](https://www.linkedin.com/in/ngminhquan) · [Portfolio](https://minhquannguyen.vercel.app/) · [Email](mailto:minhquan.alex2512@gmail.com)
 
-## About me
+## About
 
-AI undergraduate and early-stage founder based in Ho Chi Minh City, Vietnam. My work spans machine
-learning research, venture scouting and market research across three markets (Vietnam, Singapore,
-Japan), and I have led cross-functional teams of up to 12 members. I am interested in applying AI
-and data to drive innovation and tackle climate disasters in Vietnam.
+AI undergraduate based in Ho Chi Minh City, Vietnam. I do machine learning research on spatio-temporal
+and physics-informed models, and I build and deploy the systems around them: data pipelines, APIs and
+web applications. My applied focus is using AI and data for climate-disaster resilience in Vietnam.
 
 - Bachelor of AI at UTS × HCMUT
+- Research Assistant at [URA Research Group](https://ura.hcmut.edu.vn), HCMUT
+- Co-founder at [Odylytics](https://odylytics.com) (applied AI products)
 - Venture Analyst at [B71 Vietnam](https://block71.co/vietnam)
-- Co-founder at [Odylytics](https://odylytics.com)
-- Research Assistant at [URA Research Group](https://ura.hcmut.edu.vn), HCMUT, VN.
 
-## Projects
+## Research interests
 
-| Project | Description |
-| --- | --- |
-| [AquaGuard](https://aquaguard.vn) | Flood coordination platform. Led a team of 12+; validated with 500+ users and secured USD 4,000+ in grants. |
-| [EnableCode](https://enablecode.vercel.app) | Hands-free coding platform using facial gestures and visual programming. |
-| [Svaro](https://svaro.odylytics.com) | AI assistant that answers customer questions about stock, orders and deliveries in seconds. |
-| [Includio](https://includio.odylytics.com) | AI-assisted interview preparation platform for neurodivergent individuals, including people with ADHD. |
-| [Movago](https://movago.odylytics.com) | AI tool that audits every freight charge against its shipment before payment. |
+- **Spatio-temporal and causal modeling**: 3D skeleton motion, early action anticipation
+- **Physics-informed neural networks**: physiological signals from consumer electronics
+- **AI for climate resilience**: flood forecasting and disaster response coordination
+- **Applied ML systems**: moving models from experiments to deployed, evaluated products
 
-## Research
+## Publications
 
-- [Accepted] IEEE KSE 2026 - Leveraging 3D Skeleton Motion for Early Action Anticipation via Spatio-Temporal Causal Modeling (2nd author)
-- [Accepted] IEEE ICLT 2026 - Consumer Electronics Physiological Data as a Foundation for Physics-Informed Neural Networks (2nd author)
-- Co-developed HCMUT's *Introduction to Computing* textbook (2026 edition).
+- **IEEE KSE 2026** (accepted, 2nd author): *Leveraging 3D Skeleton Motion for Early Action Anticipation via Spatio-Temporal Causal Modeling*
+- **IEEE ICLT 2026** (accepted, 2nd author): *Consumer Electronics Physiological Data as a Foundation for Physics-Informed Neural Networks*
+- Co-developed HCMUT's *Introduction to Computing* textbook (2026 edition)
+
+## Selected projects
+
+| Project | Area | Description |
+| --- | --- | --- |
+| [AquaGuard](https://aquaguard.vn) | Climate / GovTech | Flood coordination platform. Led a team of 12+; validated with 500+ users and secured USD 4,000+ in grants. |
+| [Movago](https://movago.odylytics.com) | Applied AI | Audits every freight charge against its shipment before payment. |
+| [Svaro](https://svaro.odylytics.com) | Applied AI / LLM | Assistant that answers customer questions about stock, orders and deliveries in seconds. |
+| [Includio](https://includio.odylytics.com) | Applied AI / Accessibility | AI-assisted interview preparation for neurodivergent individuals, including people with ADHD. |
+| [EnableCode](https://enablecode.vercel.app) | HCI / Accessibility | Hands-free coding using facial gestures and visual programming. |
+
+## Experience
+
+- **Venture Analyst, B71 Vietnam**: venture scouting and market research across Vietnam, Singapore and Japan
+- **Co-founder, Odylytics**: product and engineering for AI tools
+- **Team lead**: cross-functional teams of up to 12 members
 
 ## Stack
 
