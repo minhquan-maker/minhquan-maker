@@ -1,27 +1,27 @@
 # Minh Quan Nguyen
 
-AI undergraduate at UTS × HCMUT · Research Assistant at URA Research Group · Co-founder at Odylytics
+AI undergraduate at UTS × HCMUT · Research Assistant at URA Research Group · Co-founder & AI Lead at Odylytics
 
 [LinkedIn](https://www.linkedin.com/in/ngminhquan) · [Portfolio](https://minhquannguyen.vercel.app/) · [Email](mailto:minhquan.alex2512@gmail.com)
 
 ## About
 
-AI undergraduate and research assistant in Ho Chi Minh City, Vietnam. I work on machine learning for
-video understanding and physiological signals, and build end-to-end AI systems that I validate with
-real users. I also work in venture scouting and market research across Vietnam, Singapore and Japan,
-and have led cross-functional teams of up to 12 members.
+AI undergraduate and research assistant in Ho Chi Minh City, Vietnam. I work on the security and
+reliability of large language models and on machine learning for video understanding, and I build
+end-to-end AI systems that I validate with real users. I have led cross-functional teams of up to
+12 members.
 
 - B.Sc. in Artificial Intelligence, UTS × HCMUT
 - Research Assistant, [URA Research Group](https://ura.hcmut.edu.vn), HCMUT
-- Co-founder, [Odylytics](https://odylytics.com)
-- Venture Analyst, [B71 Vietnam](https://block71.co/vietnam)
+- Co-founder & AI Lead, [Odylytics](https://odylytics.com)
 
 ## Research interests
 
-- **Video understanding:** early action anticipation, 3D skeleton motion, spatio-temporal causal modeling
-- **Physics-informed learning:** neural networks grounded in physiological and sensor data
-- **AI for climate resilience:** data-driven flood prediction and coordination in Vietnam
-- **Applied ML systems:** human-centred, accessible and reliable AI deployed with real users
+- **LLM security:** prompt injection, jailbreaks, red-teaming and defences for LLM-based systems
+- **Model adaptation:** fine-tuning model weights (LoRA / PEFT, alignment) and evaluating robustness after adaptation
+- **Retrieval-augmented generation:** retrieval quality, grounding, and attacks on RAG pipelines
+- **Reliable AI systems:** evaluation, observability and deployment of LLM applications with real users
+- **Earlier work:** video understanding (early action anticipation, spatio-temporal causal modeling) and physics-informed learning
 
 ## Publications
 
