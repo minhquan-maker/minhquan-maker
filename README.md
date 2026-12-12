@@ -50,7 +50,7 @@ Code, experiments and write-ups live at [github.com/minhquan-maker](https://gith
 
 ## Recognition
 
-**5× competition winner** in 2026: 3× Top 1 (EPICS 8th Contest by ASU & DOWVN, KTC Business Hackathon, OISP Presentation Contest) and 2× Top 2 (Bach Khoa Innovation, HPCC Hackathon).
+**5× competition winner** in 2026: 3× Top 1 (EPICS 8th Contest by ASU & DOWVN, KTC Business Hackathon, OISP Presentation Contest) and 3× Top 2 (Momo Tech Contest, Bach Khoa Innovation, HPCC Hackathon).
 
 Certifications: Microsoft Azure AI Essentials, Deep Learning with Python (3 certificates),
 Microsoft Azure (2 certificates), Product Management (AHA!), SQL Intermediate (HackerRank).
