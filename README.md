@@ -1,61 +1,77 @@
-# Minh Quan Nguyen
+<div align="center">
 
-AI undergraduate at UTS × HCMUT · Research Assistant at URA Research Group · Co-founder & AI Lead at Odylytics
+<a href="https://quannguyen.odylytics.com">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
+    <img src="assets/banner-dark.png" alt="Minh Quan Nguyen. LLM security, AI agents, products people use" width="100%">
+  </picture>
+</a>
 
-[LinkedIn](https://www.linkedin.com/in/ngminhquan) · [Portfolio](https://minhquannguyen.vercel.app/) · [Email](mailto:minhquan.alex2512@gmail.com)
+<br>
 
-## About
+[![Portfolio](https://img.shields.io/badge/portfolio-quannguyen.odylytics.com-ff5a1f?labelColor=0a0a0a)](https://quannguyen.odylytics.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ngminhquan-0a0a0a?labelColor=0a0a0a)](https://www.linkedin.com/in/ngminhquan)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0008--9621--1326-0a0a0a?labelColor=0a0a0a&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-9621-1326)
+[![Email](https://img.shields.io/badge/email-say_hi-0a0a0a?labelColor=0a0a0a)](mailto:minhquan.alex2512@gmail.com)
 
-AI undergraduate and research assistant in Ho Chi Minh City, Vietnam. I work on the security and
-reliability of large language models and on machine learning for video understanding, and I build
-end-to-end AI systems that I validate with real users. I have led cross-functional teams of up to
-12 members.
+[Research](#research) · [Products](#products) · [Open source](#open-source) · [Recognition](#recognition)
 
-- Bachelor of AI, UTS × HCMUT
-- Research Assistant, [URA Research Group](https://ura.hcmut.edu.vn), HCMUT
-- Co-founder & AI Lead, [Odylytics](https://odylytics.com)
+</div>
 
-## Research interests
+AI undergraduate at **UTS × HCMUT**, Research Assistant at the **[URA Research Group](https://ura.hcmut.edu.vn)**, and Co-founder & AI Lead of **[Odylytics](https://odylytics.com)**. I study how language models and agents fail, and build AI products that real people test. Based in Ho Chi Minh City.
 
-- **LLM security:** prompt injection, jailbreaks, red-teaming and defences for LLM-based systems
-- **Model adaptation:** fine-tuning model weights (LoRA / PEFT, alignment) and evaluating robustness after adaptation
-- **Retrieval-augmented generation:** retrieval quality, grounding, and attacks on RAG pipelines
-- **Reliable AI systems:** evaluation, observability and deployment of LLM applications with real users
-- **Earlier work:** video understanding (early action anticipation, spatio-temporal causal modeling) and physics-informed learning
+## Research
 
-## Publications
+**Now:** LLM security (prompt injection, jailbreaks, red-teaming), attacks on RAG pipelines, and how robust a model stays after fine-tuning.<br>
+**Earlier:** early action anticipation in video, physics-informed learning.
 
-- [Accepted] IEEE KSE 2026 - *Leveraging 3D Skeleton Motion for Early Action Anticipation via Spatio-Temporal Causal Modeling* (2nd author)
-- [Accepted] IEEE ICLT 2026 - *Consumer Electronics Physiological Data as a Foundation for Physics-Informed Neural Networks* (2nd author)
-- Co-developed HCMUT's *Introduction to Computing* textbook (2026 edition)
+| Paper | Venue | Status |
+|---|---|---|
+| Leveraging 3D Skeleton Motion for Early Action Anticipation via Spatio-Temporal Causal Modeling | IEEE KSE 2026 | **Accepted**, oral |
+| Consumer Electronics Physiological Data as a Foundation for Physics-Informed Neural Networks | IEEE ICLT 2026 | **Accepted**, oral |
+| Transition-Aware History Modeling for Skeleton-Based Early Action Anticipation | Discover AI | Under review |
 
-## Open-source
+I also co-developed HCMUT's *Introduction to Computing* textbook (2026 edition).
 
-Code, experiments and write-ups live at [github.com/minhquan-maker](https://github.com/minhquan-maker).
+## Products
 
-## Stack
+Built with the team at [Odylytics](https://github.com/Odylytics).
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=white)
+| | What it does | |
+|---|---|---|
+| **Innate** | Notices when a stranger types the right PIN into an e-wallet | [Site](https://innate.odylytics.com) · [Code](https://github.com/Odylytics/Innate_Odylytics) |
+| **AquaGuard** | Connects flood victims, rescuers and authorities in real time | [Site](https://aquaguard.odylytics.com) · [Code](https://github.com/Odylytics/AquaGuard-WebApp) |
+| **Movago** | Checks every freight invoice line against its shipment | [Site](https://movago.odylytics.com) · [Code](https://github.com/Odylytics/Movago_Odylytics) |
+| **Includio** | AI mock interviews for neurodivergent candidates | [Site](https://includio.odylytics.com) · [Code](https://github.com/Odylytics/Includio-Frontend) |
+| **EnableCode** | Hands-free coding with facial gestures | [Site](https://enablecode.vercel.app) · [Code](https://github.com/shynnguyen1004/EnableCode-FrontEnd) |
+
+## Open source
+
+| Repository | In one line | Built with |
+|---|---|---|
+| [ragkg](https://github.com/minhquan-maker/basic-rag-task-2) | Vector RAG and knowledge-graph RAG on the same documents, written by hand | Python, ChromaDB, NetworkX |
+| [dag-in-kg](https://github.com/minhquan-maker/dag-in-kg) | Embeds WordNet's concept hierarchy so "is-a" can be read from geometry | PyTorch |
+| [flood-rescue-cv](https://github.com/minhquan-maker/flood-rescue-cv) | Finds people and vehicles in drone footage of floods | PyTorch, YOLOv11 |
+| [micro-market-simulator](https://github.com/minhquan-maker/micro-market-simulator) | Five trading bots, one order book: watch a price form | Python, FastAPI, React |
+| [pennywise](https://github.com/minhquan-maker/pennywise) | A personal finance tracker that shows its working | TypeScript, React, PostgreSQL |
 
 ## Recognition
 
-**6× competition winner** in 2026: 3× Top 1 (EPICS 8th Contest by ASU & DOWVN, KTC Business Hackathon, OISP Presentation Contest) and 3× Top 2 (Momo Tech Contest, Bach Khoa Innovation, HPCC Hackathon).
+| | Competition | Project |
+|---|---|---|
+| **1st** | EPICS 8th Competition, ASU & Dow Vietnam, 2026 | AquaGuard |
+| **1st** | KTC Business Hackathon, 2026 | Movago |
+| **1st** | OISP Presentation Contest, 2025 | AquaGuard |
+| **2nd** | MoMo Tech Contest, 2026, out of 542 student teams | Innate |
+| **2nd** | Bach Khoa Innovation, 2026 | AquaGuard |
+| **2nd** | HPCC Hackathon, 2026 | |
 
-Certifications: Microsoft Azure AI Essentials, Deep Learning with Python (3 certificates),
-Microsoft Azure (2 certificates), Product Management (AHA!), SQL Intermediate (HackerRank).
+<details>
+<summary><b>Tools and certifications</b></summary>
+<br>
 
-## Recent activity
+**Tools:** Python, PyTorch, TypeScript, React, Node.js, FastAPI, PostgreSQL, Docker, Git, Power BI
 
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
+**Certifications:** Microsoft Azure AI Essentials, Microsoft Azure (2), Deep Learning with Python (3), Product Management (AHA!), SQL Intermediate (HackerRank)
+
+</details>
