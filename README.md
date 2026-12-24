@@ -7,7 +7,7 @@
   </picture>
 </a>
 
-<br><br>
+<br>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ff5a1f?style=for-the-badge)](https://quannguyen.odylytics.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ngminhquan)
