@@ -16,9 +16,9 @@
 
 </div>
 
-I work on LLM security: how models, agents and RAG pipelines get attacked, and what holds up. AI student at UTS × HCMUT, research assistant at [URA](https://ura.hcmut.edu.vn), co-founder of [Odylytics](https://odylytics.com).
+AI student at UTS × HCMUT, class of 2028. My research is on LLM security: how models, agents and RAG pipelines get attacked, and what holds up. I'm a research assistant at [URA](https://ura.hcmut.edu.vn) and co-founder of [Odylytics](https://odylytics.com), a student-led AI firm that turns research into products people can use.
 
-### Building
+### Projects
 
 - [**Innate**](https://github.com/Odylytics/Innate_Odylytics) – tells a wallet's owner from a stranger by how they type the PIN
 - [**AquaGuard**](https://github.com/Odylytics/AquaGuard-WebApp) – real-time dispatch for flood rescue
@@ -28,19 +28,28 @@ I work on LLM security: how models, agents and RAG pipelines get attacked, and w
 
 ### Research
 
-- **Leveraging 3D Skeleton Motion for Early Action Anticipation via Spatio-Temporal Causal Modeling**<br><sub>IEEE KSE 2026 · oral</sub>
-- **Consumer Electronics Physiological Data as a Foundation for Physics-Informed Neural Networks**<br><sub>IEEE ICLT 2026 · oral</sub>
-- **Transition-Aware History Modeling for Skeleton-Based Early Action Anticipation**<br><sub>under review</sub>
+- **Leveraging 3D Skeleton Motion for Early Action Anticipation via Spatio-Temporal Causal Modeling**<br>![Accepted](https://img.shields.io/badge/Accepted-2da44e?style=flat-square) IEEE KSE 2026, oral
+- **Consumer Electronics Physiological Data as a Foundation for Physics-Informed Neural Networks**<br>![Accepted](https://img.shields.io/badge/Accepted-2da44e?style=flat-square) IEEE ICLT 2026, oral
+- **Transition-Aware History Modeling for Skeleton-Based Early Action Anticipation**<br>![Under review](https://img.shields.io/badge/Under_review-eac54f?style=flat-square) Discover AI
 
 ### Recognition
 
-- MoMo Tech Contest 2026, 2nd – Innate
-- KTC Business Hackathon 2026, 1st – Movago
-- EPICS 2026 by ASU & Dow, 1st – AquaGuard
+- **Top 1** – EPICS 2026 by ASU & Dow – AquaGuard
+- **Top 1** – KTC Business Hackathon 2026 – Movago
+- **Top 1** – OISP Presentation Contest 2025 – AquaGuard
+- **Top 2** – MoMo Tech Contest 2026 – Innate
+- **Top 2** – Bach Khoa Innovation 2026 – AquaGuard
+- **Top 2** – HPCC Hackathon 2026
 
 ### Stack
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img src="assets/stack-dark.svg" height="44" alt="Python, PyTorch, FastAPI, TypeScript, React, Node.js, PostgreSQL, Docker, Git, Vercel">
-</picture>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
