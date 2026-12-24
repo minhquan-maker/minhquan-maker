@@ -16,7 +16,7 @@
 
 </div>
 
-AI student at UTS × HCMUT, class of 2028. My research is on LLM security: how models, agents and RAG pipelines get attacked, and what holds up. I'm a research assistant at [URA](https://ura.hcmut.edu.vn) and co-founder of [Odylytics](https://odylytics.com), a student-led AI firm that turns research into products people can use.
+2nd Year AI student at UTS × HCMUT, class of 2028. My research is on LLM security: how models, agents and RAG pipelines get attacked, and what holds up. I'm a research assistant at [URA](https://ura.hcmut.edu.vn) and co-founder of [Odylytics](https://odylytics.com), a student-led AI firm that turns research into products people can use.
 
 ### Projects
 
