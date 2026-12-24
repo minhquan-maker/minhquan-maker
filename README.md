@@ -7,71 +7,40 @@
   </picture>
 </a>
 
-<br>
+<br><br>
 
-[![Portfolio](https://img.shields.io/badge/portfolio-quannguyen.odylytics.com-ff5a1f?labelColor=0a0a0a)](https://quannguyen.odylytics.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ngminhquan-0a0a0a?labelColor=0a0a0a)](https://www.linkedin.com/in/ngminhquan)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0008--9621--1326-0a0a0a?labelColor=0a0a0a&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-9621-1326)
-[![Email](https://img.shields.io/badge/email-say_hi-0a0a0a?labelColor=0a0a0a)](mailto:minhquan.alex2512@gmail.com)
-
-[Research](#research) · [Products](#products) · [Open source](#open-source) · [Recognition](#recognition)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ff5a1f?style=for-the-badge)](https://quannguyen.odylytics.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ngminhquan)
+[![ORCID](https://img.shields.io/badge/ORCID-4c8c2b?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-9621-1326)
+[![Email](https://img.shields.io/badge/Email-57606a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:minhquan.alex2512@gmail.com)
 
 </div>
 
-AI undergraduate at **UTS × HCMUT**, Research Assistant at the **[URA Research Group](https://ura.hcmut.edu.vn)**, and Co-founder & AI Lead of **[Odylytics](https://odylytics.com)**. I study how language models and agents fail, and build AI products that real people test. Based in Ho Chi Minh City.
+I work on LLM security: how models, agents and RAG pipelines get attacked, and what holds up. AI student at UTS × HCMUT, research assistant at [URA](https://ura.hcmut.edu.vn), co-founder of [Odylytics](https://odylytics.com).
 
-## Research
+### Building
 
-**Now:** LLM security (prompt injection, jailbreaks, red-teaming), attacks on RAG pipelines, and how robust a model stays after fine-tuning.<br>
-**Earlier:** early action anticipation in video, physics-informed learning.
+- [**Innate**](https://github.com/Odylytics/Innate_Odylytics) – tells a wallet's owner from a stranger by how they type the PIN
+- [**AquaGuard**](https://github.com/Odylytics/AquaGuard-WebApp) – real-time dispatch for flood rescue
+- [**Movago**](https://github.com/Odylytics/Movago_Odylytics) – checks freight invoices line by line against shipments
+- [**Includio**](https://github.com/Odylytics/Includio-Frontend) – mock interviews for neurodivergent candidates
+- [**EnableCode**](https://github.com/shynnguyen1004/EnableCode-FrontEnd) – coding with facial gestures, no hands
 
-| Paper | Venue | Status |
-|---|---|---|
-| Leveraging 3D Skeleton Motion for Early Action Anticipation via Spatio-Temporal Causal Modeling | IEEE KSE 2026 | **Accepted**, oral |
-| Consumer Electronics Physiological Data as a Foundation for Physics-Informed Neural Networks | IEEE ICLT 2026 | **Accepted**, oral |
-| Transition-Aware History Modeling for Skeleton-Based Early Action Anticipation | Discover AI | Under review |
+### Research
 
-I also co-developed HCMUT's *Introduction to Computing* textbook (2026 edition).
+- **Leveraging 3D Skeleton Motion for Early Action Anticipation via Spatio-Temporal Causal Modeling**<br><sub>IEEE KSE 2026 · oral</sub>
+- **Consumer Electronics Physiological Data as a Foundation for Physics-Informed Neural Networks**<br><sub>IEEE ICLT 2026 · oral</sub>
+- **Transition-Aware History Modeling for Skeleton-Based Early Action Anticipation**<br><sub>under review</sub>
 
-## Products
+### Recognition
 
-Built with the team at [Odylytics](https://github.com/Odylytics).
+- MoMo Tech Contest 2026, 2nd – Innate
+- KTC Business Hackathon 2026, 1st – Movago
+- EPICS 2026 by ASU & Dow, 1st – AquaGuard
 
-| | What it does | |
-|---|---|---|
-| **Innate** | Notices when a stranger types the right PIN into an e-wallet | [Site](https://innate.odylytics.com) · [Code](https://github.com/Odylytics/Innate_Odylytics) |
-| **AquaGuard** | Connects flood victims, rescuers and authorities in real time | [Site](https://aquaguard.odylytics.com) · [Code](https://github.com/Odylytics/AquaGuard-WebApp) |
-| **Movago** | Checks every freight invoice line against its shipment | [Site](https://movago.odylytics.com) · [Code](https://github.com/Odylytics/Movago_Odylytics) |
-| **Includio** | AI mock interviews for neurodivergent candidates | [Site](https://includio.odylytics.com) · [Code](https://github.com/Odylytics/Includio-Frontend) |
-| **EnableCode** | Hands-free coding with facial gestures | [Site](https://enablecode.vercel.app) · [Code](https://github.com/shynnguyen1004/EnableCode-FrontEnd) |
+### Stack
 
-## Open source
-
-| Repository | In one line | Built with |
-|---|---|---|
-| [ragkg](https://github.com/minhquan-maker/basic-rag-task-2) | Vector RAG and knowledge-graph RAG on the same documents, written by hand | Python, ChromaDB, NetworkX |
-| [dag-in-kg](https://github.com/minhquan-maker/dag-in-kg) | Embeds WordNet's concept hierarchy so "is-a" can be read from geometry | PyTorch |
-| [flood-rescue-cv](https://github.com/minhquan-maker/flood-rescue-cv) | Finds people and vehicles in drone footage of floods | PyTorch, YOLOv11 |
-| [micro-market-simulator](https://github.com/minhquan-maker/micro-market-simulator) | Five trading bots, one order book: watch a price form | Python, FastAPI, React |
-| [pennywise](https://github.com/minhquan-maker/pennywise) | A personal finance tracker that shows its working | TypeScript, React, PostgreSQL |
-
-## Recognition
-
-| | Competition | Project |
-|---|---|---|
-| **1st** | EPICS 8th Competition, ASU & Dow Vietnam, 2026 | AquaGuard |
-| **1st** | KTC Business Hackathon, 2026 | Movago |
-| **1st** | OISP Presentation Contest, 2025 | AquaGuard |
-| **2nd** | MoMo Tech Contest, 2026, out of 542 student teams | Innate |
-| **2nd** | Bach Khoa Innovation, 2026 | AquaGuard |
-| **2nd** | HPCC Hackathon, 2026 | |
-
-<details>
-<summary><b>Tools and certifications</b></summary>
-<br>
-
-**Tools:** Python, PyTorch, TypeScript, React, Node.js, FastAPI, PostgreSQL, Docker, Git, Power BI
-
-**Certifications:** Microsoft Azure AI Essentials, Microsoft Azure (2), Deep Learning with Python (3), Product Management (AHA!), SQL Intermediate (HackerRank)
-
-</details>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img src="assets/stack-dark.svg" height="44" alt="Python, PyTorch, FastAPI, TypeScript, React, Node.js, PostgreSQL, Docker, Git, Vercel">
+</picture>
